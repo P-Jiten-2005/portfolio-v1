@@ -34,7 +34,6 @@ export const projects: Project[] = [
       "A multi-stage verification pipeline fuses weighted confidences and keeps an audit trail for every shot.",
       "Registration, homography and alignment metrics are logged so accuracy can be measured, not guessed.",
     ],
-    numbers: [{ value: "25%", label: "higher verification throughput" }],
   },
   {
     slug: "crisis-command-centre",

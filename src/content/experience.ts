@@ -7,7 +7,7 @@ export const work: Role[] = [
     title: "AI / Software Engineering Intern",
     when: "Jun 2026 – Present",
     points: [
-      "Improved target verification throughput by 25% and cut false positives on TARIS, an AI-powered multi-lane shooting range scoring system, by building statistical validation pipelines for localization accuracy and confidence.",
+      "Built statistical validation pipelines for localization accuracy and confidence on TARIS, an AI-powered multi-lane shooting range scoring system, and cut false positives.",
       "Designed a multi-stage verification pipeline with weighted confidence fusion and audit trails for high-throughput video streams.",
       "Built FastAPI services and real-time validation workflows with dashboard components for low-latency scoring and telemetry.",
       "Instrumented the vision pipeline to log registration, homography and alignment metrics for benchmarking.",
